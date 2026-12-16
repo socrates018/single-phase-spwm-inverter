@@ -1,0 +1,17 @@
+# MATLAB / Simulink
+*.slxc
+slprj/
+sccprj/
+*.asv
+*.m~
+*.autosave
+*.r20*_bak
+codegen/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*~
